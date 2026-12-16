@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = 'I told my alarm clock we needed space, so now it wakes me up from the kitchen — louder, and with judgment.'
+ENTRY = "My houseplant and I have an agreement: I water it, and it pretends my singing is rain."
 
 def main() -> None:
     out = Path("/output")
